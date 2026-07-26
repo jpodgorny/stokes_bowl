@@ -238,9 +238,6 @@ Required files
   (must be stored in a directory called "tables", for reprocessing of photons in distant
   opaque bowl-shaped structure, more details in Podgorný J. et al. (2024), Podgorný J. (2025))
   - [32287653.zip](https://doi.org/10.6084/m9.figshare.32287653)
-* **Theta limit functions**
-  - visbility_line.txt
-  - visbility_line_c.txt
 
 
 Installation and usage in XSPEC
