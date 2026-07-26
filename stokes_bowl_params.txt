@@ -191,8 +191,6 @@ Further output of the model
 When the fit is finished the XSPEC command xset can be used to see the following 
 additional information of the model:
 
-* Theta_degrees
-  - the true half-opening angle Theta converted to degrees measured from the rotation axis
 * inc_degrees
   - inclination in degrees measured from the rotation axis, i.e. "acos(cos_incl)/PI*180."
 * L
